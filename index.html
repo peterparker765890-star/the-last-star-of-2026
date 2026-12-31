@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Last Star of 2026 | Jack & Quiet</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: radial-gradient(ellipse at top, #39205e, #100b24 65%, #080611);
+    color: white;
+    font-family: Georgia, serif;
+    overflow-x: hidden;
+}
+
+#stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 3s infinite;
+}
+
+@keyframes twinkle {
+    0%,100% { opacity: .2; }
+    50% { opacity: 1; }
+}
+
+section {
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.card {
+    width: min(750px, 100%);
+    padding: 45px 25px;
+    border: 1px solid #b99aff55;
+    border-radius: 25px;
+    background: #ffffff0b;
+    box-shadow: 0 20px 80px #0007;
+    backdrop-filter: blur(10px);
+}
+
+.tag {
+    color: #d7baff;
+    font: 12px Arial;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(45px, 9vw, 85px);
+    margin: 25px 0;
+    text-shadow: 0 0 30px #c084fc;
+}
+
+h2 {
+    font-size: clamp(28px, 6vw, 48px);
+    margin: 25px 0;
+}
+
+p {
+    color: #d5c8e8;
+    font-size: 18px;
+    line-height: 1.9;
+    margin: 18px 0;
+}
+
+.purple {
+    color: #e9c6ff;
+}
+
+.names {
+    font-size: clamp(35px, 8vw, 65px);
+    color: #f3d7ff;
+    margin: 30px 0;
+}
+
+.line {
+    width: 100px;
+    height: 1px;
+    background: #d8b4fe;
+    margin: 25px auto;
+}
+
+button, .next {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 25px;
+    border: 1px solid #d8b4fe;
+    border-radius: 30px;
+    background: #9b72d533;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover, .next:hover {
+    background: #9b72d577;
+}
+
+.letter {
+    text-align: left;
+}
+
+.letter h2 {
+    text-align: center;
+}
+
+.letter .tag {
+    text-align: center;
+}
+
+footer {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 25px;
+    color: #bca9d7;
+    font: 11px Arial;
+    letter-spacing: 3px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<!-- OPENING -->
+<section id="home">
+<div class="card">
+
+<div class="tag">A little universe made with happiness</div>
+
+<h1>
+The Last Star<br>
+<span class="purple">of 2026</span>
+</h1>
+
+<div class="line"></div>
+
+<p>
+Hey, my dear Angry Bird...<br>
+Someone had a little New Year surprise in mind.
+</p>
+
+<button onclick="document.getElementById('reveal').scrollIntoView({behavior:'smooth'})">
+Discover Your Surprise ✦
+</button>
+
+</div>
+</section>
+
+<!-- SURPRISE -->
+<section id="reveal">
+<div class="card">
+
+<div class="tag">A little secret</div>
+
+<h2>You thought I was just waiting for New Year?</h2>
+
+<p>
+Actually, I was putting together a little corner
+of the universe for you.
+</p>
+
+<p>
+Something I started because the thought of
+welcoming 2027 made me happy.
+</p>
+
+<h2 class="purple">A tiny surprise from your Crazy Stupid 💜</h2>
+
+<a class="next" href="#world">Continue ✦</a>
+
+</div>
+</section>
+
+<!-- OUR WORLD -->
+<section id="world">
+<div class="card">
+
+<div class="tag">Our little universe</div>
+
+<div class="names">
+JACK <span class="purple">✦</span> QUIET
+</div>
+
+<div class="line"></div>
+
+<p>
+To my Dear Angry Bird.<br>
+To my Dear Zawjati.<br>
+To my Dear Forever.<br>
+To my Saiyaara. 💜
+</p>
+
+<p>
+Some names become special because of
+the memories and meaning we give them.
+</p>
+
+<a class="next" href="#wish">One More Thing ✦</a>
+
+</div>
+</section>
+
+<!-- NEW YEAR WISH -->
+<section id="wish">
+<div class="card">
+
+<div class="tag">A wish for 2027</div>
+
+<h2>More understanding.<br>More little joys.</h2>
+
+<p>
+May the new year bring us more laughter,
+kind conversations, beautiful memories,
+patience, trust and reasons to smile.
+</p>
+
+<p>
+Not a promise that every day will be perfect.
+Just a hope that we keep choosing honesty,
+respect and understanding.
+</p>
+
+<a class="next" href="#letter">Read My Little Letter ✦</a>
+
+</div>
+</section>
+
+<!-- LETTER -->
+<section id="letter">
+<div class="card letter">
+
+<div class="tag">A note from Jack</div>
+
+<h2>To My Saiyaara 💜</h2>
+
+<div class="line"></div>
+
+<p>Hey, Quiet...</p>
+
+<p>
+I started making this when I was excited about
+the thought of a new year and wanted to create
+something beautiful for you.
+</p>
+
+<p>
+Every little part of this page came from
+that happy thought.
+</p>
+
+<p>
+I hope 2027 gives us more chances to understand
+each other, more silly moments, more laughter
+and memories worth keeping.
+</p>
+
+<p>
+I know no year can be perfect, but I hope
+we meet its ups and downs with patience,
+honesty and kindness.
+</p>
+
+<p>
+This little website is simply a reminder
+that before the calendar changed, I was
+already looking forward to a fresh beginning
+and wanted to share that happiness with you.
+</p>
+
+<p>
+Happy New Year, my dear Angry Bird,
+my dear Zawjati, my dear Forever,
+my Saiyaara. 💜
+</p>
+
+<p style="text-align:right;color:#edceff">
+— Your Crazy Stupid,<br>
+Jack
+</p>
+
+<div style="text-align:center">
+<a class="next" href="#final">The Last Star ✦</a>
+</div>
+
+</div>
+</section>
+
+<!-- FINAL -->
+<section id="final">
+<div class="card">
+
+<div class="tag">2026 → 2027</div>
+
+<h1>Keep Shining.</h1>
+
+<div class="names">
+JACK <span class="purple">✦</span> QUIET
+</div>
+
+<div class="line"></div>
+
+<p>
+May the next chapter be gentle,
+bright and full of beautiful moments.
+</p>
+
+<h2 class="purple">Happy New Year 💜</h2>
+
+<p class="tag">A little universe, made with care.</p>
+
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})">
+Back to the Stars ↑
+</button>
+
+</div>
+</section>
+
+<footer>
+MADE WITH CARE · JACK × QUIET · 2027
+</footer>
+
+<script>
+const sky = document.getElementById("stars");
+
+let seed = 2027;
+
+function random() {
+    seed = (seed * 16807) % 2147483647;
+    return (seed - 1) / 2147483646;
+}
+
+for (let i = 0; i < 115; i++) {
+
+    const star = document.createElement("div");
+
+    star.className = "star";
+
+    star.style.left = random() * 100 + "%";
+    star.style.top = random() * 100 + "%";
+
+    star.style.animationDelay = random() * 4 + "s";
+
+    sky.appendChild(star);
+}
+</script>
+
+</body>
+</html>
