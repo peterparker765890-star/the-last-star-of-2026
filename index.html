@@ -593,14 +593,15 @@ for(let i = 0; i < 150; i++) {
 }
 
 
-// BACKGROUND PLAYLIST
-// Use only audio files you own or have permission to play.
-// Keep them in the "music" folder.
+// INVISIBLE BACKGROUND PLAYLIST
+
+// These files must be in the same folder as index.html.
+// Use only audio files you have permission to distribute.
 
 const playlist = [
-    "music/track-1.mp3",
-    "music/track-2.mp3",
-    "music/track-3.mp3"
+    "still-with-you.mp3",
+    "my-you.mp3",
+    "Euphoria.mp3"
 ];
 
 const player = document.getElementById("backgroundMusic");
@@ -610,40 +611,56 @@ let musicStarted = false;
 
 async function playPlaylist() {
 
-    if(musicStarted) return;
+    if (musicStarted) return;
 
     musicStarted = true;
-
-    player.volume = 0.35;
-
     currentTrack = 0;
 
+    player.volume = 0.35;
     player.src = playlist[currentTrack];
 
     try {
+
         await player.play();
+
         document.getElementById("musicStatus").style.display = "block";
+
     } catch(error) {
+
         musicStarted = false;
-        console.log("Audio playback could not start:", error);
+
+        console.error("Music playback failed:", error);
+
     }
 }
 
-player.addEventListener("ended", function() {
+
+// PLAY NEXT TRACK AUTOMATICALLY
+
+player.addEventListener("ended", async function() {
 
     currentTrack++;
 
-    if(currentTrack >= playlist.length) {
+    if (currentTrack >= playlist.length) {
         currentTrack = 0;
     }
 
     player.src = playlist[currentTrack];
 
-    player.play().catch(error => {
-        console.log("Next track could not play:", error);
-    });
+    try {
+
+        await player.play();
+
+    } catch(error) {
+
+        console.error("Next track failed:", error);
+
+    }
 
 });
+
+
+// START MUSIC WHEN SHE ENTERS
 
 document.getElementById("enterButton")
 .addEventListener("click", function() {
