@@ -3,9 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Last Star of 2026 | Jack & Quiet</title>
+<meta name="theme-color" content="#10091f">
+
+<title>The Last Star of 2026 | Jack & Quiet 💜</title>
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap');
+
+:root {
+    --purple: #c084fc;
+    --pink: #f0abfc;
+    --light: #f9eaff;
+    --bg: #090512;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -17,9 +28,9 @@ html {
 }
 
 body {
-    background: radial-gradient(ellipse at top, #39205e, #100b24 65%, #080611);
+    background: var(--bg);
     color: white;
-    font-family: Georgia, serif;
+    font-family: 'Cormorant Garamond', serif;
     overflow-x: hidden;
 }
 
@@ -28,122 +39,242 @@ body {
     inset: 0;
     pointer-events: none;
     z-index: 0;
+    overflow: hidden;
 }
 
 .star {
     position: absolute;
-    width: 2px;
-    height: 2px;
     background: white;
     border-radius: 50%;
-    animation: twinkle 3s infinite;
+    animation: twinkle 3s infinite ease-in-out;
 }
 
 @keyframes twinkle {
-    0%,100% { opacity: .2; }
-    50% { opacity: 1; }
+    0%,100% { opacity: .15; transform: scale(.7); }
+    50% { opacity: 1; transform: scale(1.5); }
 }
 
-section {
-    min-height: 100vh;
-    padding: 40px 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
+.glow {
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: #8b5cf6;
+    filter: blur(150px);
+    opacity: .12;
+    pointer-events: none;
+}
+
+.glow.one {
+    top: 10%;
+    left: -150px;
+}
+
+.glow.two {
+    bottom: 5%;
+    right: -150px;
+}
+
+main, footer {
     position: relative;
     z-index: 1;
 }
 
-.card {
-    width: min(750px, 100%);
-    padding: 45px 25px;
-    border: 1px solid #b99aff55;
+section {
+    min-height: 100vh;
+    padding: 100px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.container {
+    width: min(850px, 100%);
+    padding: clamp(25px, 5vw, 60px);
+    background: linear-gradient(145deg,
+        rgba(255,255,255,.07),
+        rgba(255,255,255,.015));
+    border: 1px solid rgba(216,180,254,.25);
     border-radius: 25px;
-    background: #ffffff0b;
-    box-shadow: 0 20px 80px #0007;
-    backdrop-filter: blur(10px);
+    box-shadow: 0 20px 100px rgba(0,0,0,.4);
+    backdrop-filter: blur(12px);
 }
 
 .tag {
-    color: #d7baff;
-    font: 12px Arial;
+    font-family: Montserrat, sans-serif;
+    font-size: 10px;
     letter-spacing: 4px;
+    color: #d8b4fe;
     text-transform: uppercase;
+    line-height: 2;
 }
 
 h1 {
-    font-size: clamp(45px, 9vw, 85px);
+    font-size: clamp(48px, 10vw, 95px);
+    font-weight: 400;
+    line-height: 1.05;
     margin: 25px 0;
-    text-shadow: 0 0 30px #c084fc;
 }
 
 h2 {
-    font-size: clamp(28px, 6vw, 48px);
+    font-size: clamp(32px, 6vw, 58px);
+    font-weight: 400;
     margin: 25px 0;
 }
 
-p {
-    color: #d5c8e8;
-    font-size: 18px;
-    line-height: 1.9;
-    margin: 18px 0;
+.script {
+    font-family: 'Great Vibes', cursive;
+    color: var(--pink);
 }
 
 .purple {
-    color: #e9c6ff;
+    color: var(--purple);
+}
+
+p {
+    font-size: clamp(19px, 3vw, 23px);
+    line-height: 1.8;
+    color: #dfd2ed;
+    margin: 18px 0;
+}
+
+.divider {
+    width: 110px;
+    height: 1px;
+    margin: 30px auto;
+    background: linear-gradient(
+        90deg, transparent, #d8b4fe, transparent
+    );
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 30px;
+    border: 1px solid #c084fc;
+    border-radius: 50px;
+    background: linear-gradient(90deg,#7c3aed44,#db277744);
+    color: white;
+    font-family: Montserrat, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #a855f755;
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #c084fc66;
 }
 
 .names {
-    font-size: clamp(35px, 8vw, 65px);
-    color: #f3d7ff;
-    margin: 30px 0;
+    font-size: clamp(35px, 9vw, 75px);
+    letter-spacing: 5px;
+    color: #f5d9ff;
 }
 
-.line {
-    width: 100px;
-    height: 1px;
-    background: #d8b4fe;
-    margin: 25px auto;
+.heart {
+    color: #e879f9;
+    text-shadow: 0 0 20px #e879f9;
 }
 
-button, .next {
-    display: inline-block;
-    margin-top: 25px;
-    padding: 15px 25px;
-    border: 1px solid #d8b4fe;
-    border-radius: 30px;
-    background: #9b72d533;
-    color: white;
-    font-size: 14px;
-    text-decoration: none;
-    cursor: pointer;
+.photo {
+    width: 100%;
+    display: block;
+    margin: 30px auto;
+    border-radius: 18px;
+    border: 1px solid #d8b4fe55;
+    box-shadow: 0 15px 55px #0009;
+    transition: .4s;
 }
 
-button:hover, .next:hover {
-    background: #9b72d577;
+.photo:hover {
+    transform: scale(1.015);
+    box-shadow: 0 0 35px #a855f766;
+}
+
+.caption {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(30px, 6vw, 48px);
+    color: #e9c6ff;
+    margin: 25px 0;
 }
 
 .letter {
     text-align: left;
 }
 
-.letter h2 {
-    text-align: center;
+.letter p {
+    margin: 22px 0;
 }
 
-.letter .tag {
-    text-align: center;
+.song {
+    padding: 22px;
+    margin: 18px 0;
+    border: 1px solid #c084fc55;
+    border-radius: 15px;
+    background: #ffffff08;
+}
+
+.song h3 {
+    font-size: 27px;
+    font-weight: 400;
+    color: #f0d5ff;
+}
+
+.song p {
+    font-family: Montserrat, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.song a {
+    color: #e9c6ff;
+    text-decoration: none;
+    font-family: Montserrat, sans-serif;
+    font-size: 12px;
 }
 
 footer {
-    position: relative;
-    z-index: 1;
     text-align: center;
-    padding: 25px;
-    color: #bca9d7;
-    font: 11px Arial;
+    padding: 35px 15px;
+    font-family: Montserrat, sans-serif;
+    font-size: 10px;
     letter-spacing: 3px;
+    color: #bca9d7;
+}
+
+.fade {
+    animation: appear 1.8s ease both;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width:600px) {
+    section {
+        padding: 70px 15px;
+    }
+
+    .container {
+        padding: 30px 20px;
+    }
+
+    .names {
+        letter-spacing: 2px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
 }
 </style>
 </head>
@@ -151,206 +282,446 @@ footer {
 <body>
 
 <div id="stars"></div>
+<div class="glow one"></div>
+<div class="glow two"></div>
 
-<!-- OPENING -->
+<main>
+
+<!-- 01 OPENING -->
+
 <section id="home">
-<div class="card">
+<div class="container fade">
 
-<div class="tag">A little universe made with happiness</div>
+<div class="tag">
+A little universe created with happiness
+</div>
 
 <h1>
 The Last Star<br>
-<span class="purple">of 2026</span>
+<span class="script">of 2026</span>
 </h1>
 
-<div class="line"></div>
+<div class="divider"></div>
 
 <p>
-Hey, my dear Angry Bird...<br>
-Someone had a little New Year surprise in mind.
+Some surprises are not bought.<br>
+Some are created with a little happiness,<br>
+a little imagination and a lot of meaning.
 </p>
 
-<button onclick="document.getElementById('reveal').scrollIntoView({behavior:'smooth'})">
-Discover Your Surprise ✦
-</button>
+<p class="script" style="font-size:35px">
+Hey, my dear Angry Bird... 💜
+</p>
+
+<a class="btn" href="#surprise">
+ENTER OUR LITTLE UNIVERSE ✦
+</a>
 
 </div>
 </section>
 
-<!-- SURPRISE -->
-<section id="reveal">
-<div class="card">
 
-<div class="tag">A little secret</div>
+<!-- 02 SURPRISE -->
 
-<h2>You thought I was just waiting for New Year?</h2>
+<section id="surprise">
+<div class="container">
+
+<div class="tag">A little secret from Jack</div>
+
+<h2>
+You know what?
+</h2>
 
 <p>
-Actually, I was putting together a little corner
-of the universe for you.
+While everyone was waiting for the New Year,
+someone was secretly creating something special.
 </p>
 
 <p>
-Something I started because the thought of
-welcoming 2027 made me happy.
+A little website, a little universe,
+a few memories and a beautiful dream.
 </p>
 
-<h2 class="purple">A tiny surprise from your Crazy Stupid 💜</h2>
+<div class="divider"></div>
 
-<a class="next" href="#world">Continue ✦</a>
+<h2 class="script">
+And that someone was your Crazy Stupid. 💜
+</h2>
+
+<a class="btn" href="#universe">DISCOVER MORE ✦</a>
 
 </div>
 </section>
 
-<!-- OUR WORLD -->
-<section id="world">
-<div class="card">
 
-<div class="tag">Our little universe</div>
+<!-- 03 JACK AND QUIET -->
+
+<section id="universe">
+<div class="container">
+
+<div class="tag">Two names, one little universe</div>
 
 <div class="names">
-JACK <span class="purple">✦</span> QUIET
+JACK <span class="heart">✦</span> QUIET
 </div>
 
-<div class="line"></div>
+<div class="divider"></div>
 
 <p>
-To my Dear Angry Bird.<br>
-To my Dear Zawjati.<br>
-To my Dear Forever.<br>
-To my Saiyaara. 💜
+My Dear Angry Bird.<br>
+My Dear Zawjati.<br>
+My Dear Forever.<br>
+My Saiyaara Mine.
 </p>
 
 <p>
-Some names become special because of
-the memories and meaning we give them.
+And your favourite nickname for me?
 </p>
 
-<a class="next" href="#wish">One More Thing ✦</a>
-
-</div>
-</section>
-
-<!-- NEW YEAR WISH -->
-<section id="wish">
-<div class="card">
-
-<div class="tag">A wish for 2027</div>
-
-<h2>More understanding.<br>More little joys.</h2>
+<h2 class="script">
+Crazy Stupid 💜
+</h2>
 
 <p>
-May the new year bring us more laughter,
-kind conversations, beautiful memories,
-patience, trust and reasons to smile.
+Some little names carry more memories
+than a thousand words.
 </p>
 
-<p>
-Not a promise that every day will be perfect.
-Just a hope that we keep choosing honesty,
-respect and understanding.
-</p>
-
-<a class="next" href="#letter">Read My Little Letter ✦</a>
+<a class="btn" href="#soundtrack">OUR SOUNDTRACK ♫</a>
 
 </div>
 </section>
 
-<!-- LETTER -->
+
+<!-- 04 BTS SOUNDTRACK -->
+
+<section id="soundtrack">
+<div class="container">
+
+<div class="tag">The songs behind our little universe</div>
+
+<h2 class="script">Our Little Soundtrack 🎵</h2>
+
+<p>
+Three melodies. Three different feelings.
+One beautiful New Year atmosphere.
+</p>
+
+<div class="divider"></div>
+
+<div class="song">
+<h3>🌙 Still With You</h3>
+<p>JUNGKOOK · MIDNIGHT DREAMS</p>
+<a href="https://www.youtube.com/results?search_query=Jungkook+Still+With+You+official"
+target="_blank" rel="noopener">
+LISTEN ON YOUTUBE ↗
+</a>
+</div>
+
+<div class="song">
+<h3>💜 My You</h3>
+<p>JUNGKOOK · HEARTFELT MOMENTS</p>
+<a href="https://www.youtube.com/results?search_query=Jungkook+My+You+official"
+target="_blank" rel="noopener">
+LISTEN ON YOUTUBE ↗
+</a>
+</div>
+
+<div class="song">
+<h3>✨ Euphoria</h3>
+<p>JUNGKOOK · NEW BEGINNINGS</p>
+<a href="https://www.youtube.com/results?search_query=Jungkook+Euphoria+official"
+target="_blank" rel="noopener">
+LISTEN ON YOUTUBE ↗
+</a>
+</div>
+
+<p class="script">
+A little melody for a little universe. 💜
+</p>
+
+<a class="btn" href="#newyear">NEXT CHAPTER ✦</a>
+
+</div>
+</section>
+
+
+<!-- 05 NEW YEAR WISH -->
+
+<section id="newyear">
+<div class="container">
+
+<div class="tag">A midnight wish from Jack</div>
+
+<h2 class="script">
+Happy New Year
+</h2>
+
+<h2>My Dear Forever 💜</h2>
+
+<img
+src="new%20year%20wish.png"
+alt="Jack and Quiet beneath a beautiful purple moon"
+class="photo">
+
+<p>
+A new year. A new chapter.
+A thousand beautiful possibilities.
+</p>
+
+<p>
+I hope the coming days bring us
+more smiles, understanding, kindness,
+wonderful memories and reasons to be happy.
+</p>
+
+<div class="divider"></div>
+
+<h2 class="script">
+With love, Jack. 💜
+</h2>
+
+<a class="btn" href="#gift">ONE MORE SURPRISE 🎁</a>
+
+</div>
+</section>
+
+
+<!-- 06 GIFT -->
+
+<section id="gift">
+<div class="container">
+
+<div class="tag">Something special, just for you</div>
+
+<h2 class="script">
+A Little Gift 🎁
+</h2>
+
+<p>
+I wanted to include something special
+in this New Year surprise.
+</p>
+
+<img
+src="new%20year%20gift(anklets%20for%20my%20darlings%20leg).jpg"
+alt="A special New Year gift"
+class="photo">
+
+<p class="caption">
+A little sparkle for someone special. 💜
+</p>
+
+<p>
+It's not about how big a gift is.
+It's about the thought behind it.
+</p>
+
+<a class="btn" href="#dream">A LITTLE DREAM 🌌</a>
+
+</div>
+</section>
+
+
+<!-- 07 DREAM FUTURE -->
+
+<section id="dream">
+<div class="container">
+
+<div class="tag">A little dream beneath the stars</div>
+
+<h2 class="script">
+Our Dream Universe
+</h2>
+
+<p>
+Sometimes imagination creates
+the most beautiful little worlds.
+</p>
+
+<img
+src="family%20dream.png"
+alt="Jack and Quiet's imagined future family"
+class="photo">
+
+<div class="divider"></div>
+
+<h2 class="script">Our Little Dream Family 💜</h2>
+
+<p>
+🐈 Yoongi — our beautiful white cat.
+</p>
+
+<p>
+👧 Maha — our imagined little daughter.
+</p>
+
+<p>
+👦 Asif — our imagined little son.
+</p>
+
+<div class="divider"></div>
+
+<h2 class="script">SALMA'S CITADEL 🏡</h2>
+
+<p>
+A dream home beneath a beautiful sky.
+A little garden, warm lights,
+a peaceful atmosphere and countless dreams.
+</p>
+
+<p>
+A fictional little future imagined
+with happiness and hope.
+</p>
+
+<a class="btn" href="#letter">ONE LAST LETTER 💌</a>
+
+</div>
+</section>
+
+
+<!-- 08 FINAL LETTER -->
+
 <section id="letter">
-<div class="card letter">
+<div class="container letter">
 
-<div class="tag">A note from Jack</div>
+<div class="tag" style="text-align:center">
+Before the stars say goodbye to 2026
+</div>
 
-<h2>To My Saiyaara 💜</h2>
+<h2 class="script" style="text-align:center">
+To My Saiyaara 💜
+</h2>
 
-<div class="line"></div>
+<div class="divider"></div>
 
 <p>Hey, Quiet...</p>
 
 <p>
-I started making this when I was excited about
-the thought of a new year and wanted to create
-something beautiful for you.
+I don't know where to begin because
+there are so many little things
+I wanted to put into this surprise.
 </p>
 
 <p>
-Every little part of this page came from
-that happy thought.
+I started creating this when I was happy
+and excited about welcoming another year.
+I wanted to make something different,
+something that would bring a smile to you.
 </p>
 
 <p>
-I hope 2027 gives us more chances to understand
-each other, more silly moments, more laughter
-and memories worth keeping.
+I imagined the colours, the stars,
+the music, the little pictures
+and all these tiny details.
 </p>
 
 <p>
-I know no year can be perfect, but I hope
-we meet its ups and downs with patience,
-honesty and kindness.
+I wanted this to be more than just a website.
+I wanted it to be a little memory
+of how excited I was about this new beginning.
 </p>
 
 <p>
-This little website is simply a reminder
-that before the calendar changed, I was
-already looking forward to a fresh beginning
-and wanted to share that happiness with you.
+I hope 2027 brings us more understanding,
+more laughter, more silly conversations
+and beautiful memories.
 </p>
 
 <p>
-Happy New Year, my dear Angry Bird,
-my dear Zawjati, my dear Forever,
-my Saiyaara. 💜
+May we always have the patience
+to listen, the courage to communicate
+and the kindness to understand.
 </p>
 
-<p style="text-align:right;color:#edceff">
-— Your Crazy Stupid,<br>
-Jack
+<p>
+Thank you for being a part of
+my 2026 story.
 </p>
 
-<div style="text-align:center">
-<a class="next" href="#final">The Last Star ✦</a>
-</div>
+<p>
+And now, here's to a brand-new chapter.
+</p>
+
+<div class="divider"></div>
+
+<p style="text-align:center;font-size:27px">
+Happy New Year,<br>
+<span class="script" style="font-size:45px">
+My Dear Forever 💜
+</span>
+</p>
+
+<p style="text-align:right;color:#e9c6ff">
+Your Crazy Stupid,<br>
+Jack.
+</p>
+
+<a class="btn" href="#final">
+THE LAST STAR ✦
+</a>
 
 </div>
 </section>
 
-<!-- FINAL -->
+
+<!-- 09 FINAL -->
+
 <section id="final">
-<div class="card">
+<div class="container">
 
 <div class="tag">2026 → 2027</div>
 
-<h1>Keep Shining.</h1>
+<h1 class="script">
+A New Beginning
+</h1>
 
 <div class="names">
-JACK <span class="purple">✦</span> QUIET
+JACK <span class="heart">✦</span> QUIET
 </div>
 
-<div class="line"></div>
+<div class="divider"></div>
 
 <p>
-May the next chapter be gentle,
-bright and full of beautiful moments.
+Different dreams.<br>
+Different little moments.<br>
+One beautiful universe.
 </p>
 
-<h2 class="purple">Happy New Year 💜</h2>
+<h2 class="script">
+Keep Shining, My Saiyaara. 💜
+</h2>
 
-<p class="tag">A little universe, made with care.</p>
+<p>
+Happy New Year 2027!
+</p>
 
-<button onclick="window.scrollTo({top:0,behavior:'smooth'})">
-Back to the Stars ↑
-</button>
+<div class="divider"></div>
+
+<p class="tag">
+Made with care · Jack × Quiet
+</p>
+
+<a class="btn" href="#home">
+BACK TO OUR STARS ↑
+</a>
 
 </div>
 </section>
 
+</main>
+
 <footer>
-MADE WITH CARE · JACK × QUIET · 2027
+THE LAST STAR OF 2026<br><br>
+A LITTLE UNIVERSE CREATED BY JACK 💜
 </footer>
 
+
 <script>
+
+// BEAUTIFUL RANDOM STAR FIELD
+
 const sky = document.getElementById("stars");
 
 let seed = 2027;
@@ -360,19 +731,55 @@ function random() {
     return (seed - 1) / 2147483646;
 }
 
-for (let i = 0; i < 115; i++) {
+for(let i = 0; i < 150; i++) {
 
     const star = document.createElement("div");
 
     star.className = "star";
 
+    const size = random() * 3 + 1;
+
+    star.style.width = size + "px";
+    star.style.height = size + "px";
+
     star.style.left = random() * 100 + "%";
     star.style.top = random() * 100 + "%";
 
-    star.style.animationDelay = random() * 4 + "s";
+    star.style.animationDelay = random() * 5 + "s";
 
     sky.appendChild(star);
 }
+
+
+// SMOOTH REVEAL ANIMATION
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting) {
+
+            entry.target.animate(
+                [
+                    {opacity: 0.65, transform: "translateY(18px)"},
+                    {opacity: 1, transform: "translateY(0)"}
+                ],
+                {
+                    duration: 900,
+                    easing: "ease-out"
+                }
+            );
+
+        }
+
+    });
+
+}, {threshold: 0.15});
+
+document.querySelectorAll(".container").forEach(card => {
+    observer.observe(card);
+});
+
 </script>
 
 </body>
