@@ -5,275 +5,212 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#10091f">
 
-<title>The Last Star of 2026 | Jack & Quiet 💜</title>
+<title>The Last Star of 2026 | Jack & Quiet</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap');
-
 :root {
-    --purple: #c084fc;
-    --pink: #f0abfc;
-    --light: #f9eaff;
-    --bg: #090512;
+    --purple:#c084fc;
+    --pink:#f0abfc;
+    --white:#fff5ff;
+    --bg:#090512;
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+    scroll-behavior:smooth;
 }
 
 body {
-    background: var(--bg);
-    color: white;
-    font-family: 'Cormorant Garamond', serif;
-    overflow-x: hidden;
+    background:var(--bg);
+    color:var(--white);
+    font-family:'Cormorant Garamond',serif;
+    overflow-x:hidden;
 }
 
 #stars {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 0;
-    overflow: hidden;
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:0;
+    overflow:hidden;
 }
 
 .star {
-    position: absolute;
-    background: white;
-    border-radius: 50%;
-    animation: twinkle 3s infinite ease-in-out;
+    position:absolute;
+    background:white;
+    border-radius:50%;
+    animation:twinkle 3s infinite ease-in-out;
 }
 
 @keyframes twinkle {
-    0%,100% { opacity: .15; transform: scale(.7); }
-    50% { opacity: 1; transform: scale(1.5); }
+    0%,100% {opacity:.15;transform:scale(.7)}
+    50% {opacity:1;transform:scale(1.5)}
 }
 
 .glow {
-    position: fixed;
-    width: 350px;
-    height: 350px;
-    border-radius: 50%;
-    background: #8b5cf6;
-    filter: blur(150px);
-    opacity: .12;
-    pointer-events: none;
+    position:fixed;
+    width:300px;
+    height:300px;
+    background:#9333ea;
+    filter:blur(140px);
+    opacity:.18;
+    border-radius:50%;
+    pointer-events:none;
 }
 
-.glow.one {
-    top: 10%;
-    left: -150px;
-}
+.glow.one {top:5%;left:-150px}
+.glow.two {bottom:5%;right:-150px}
 
-.glow.two {
-    bottom: 5%;
-    right: -150px;
-}
-
-main, footer {
-    position: relative;
-    z-index: 1;
+main,footer {
+    position:relative;
+    z-index:1;
 }
 
 section {
-    min-height: 100vh;
-    padding: 100px 22px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
+    min-height:100vh;
+    padding:85px 18px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
 }
 
 .container {
-    width: min(850px, 100%);
-    padding: clamp(25px, 5vw, 60px);
-    background: linear-gradient(145deg,
-        rgba(255,255,255,.07),
-        rgba(255,255,255,.015));
-    border: 1px solid rgba(216,180,254,.25);
-    border-radius: 25px;
-    box-shadow: 0 20px 100px rgba(0,0,0,.4);
-    backdrop-filter: blur(12px);
+    width:min(850px,100%);
+    padding:clamp(25px,5vw,60px);
+    background:linear-gradient(145deg,#ffffff10,#ffffff03);
+    border:1px solid #c084fc44;
+    border-radius:25px;
+    box-shadow:0 20px 90px #0008;
+    backdrop-filter:blur(12px);
 }
 
 .tag {
-    font-family: Montserrat, sans-serif;
-    font-size: 10px;
-    letter-spacing: 4px;
-    color: #d8b4fe;
-    text-transform: uppercase;
-    line-height: 2;
+    font-family:Montserrat,sans-serif;
+    font-size:10px;
+    letter-spacing:4px;
+    color:#d8b4fe;
+    text-transform:uppercase;
+    line-height:2;
 }
 
 h1 {
-    font-size: clamp(48px, 10vw, 95px);
-    font-weight: 400;
-    line-height: 1.05;
-    margin: 25px 0;
+    font-size:clamp(48px,10vw,95px);
+    font-weight:400;
+    line-height:1.05;
+    margin:25px 0;
 }
 
 h2 {
-    font-size: clamp(32px, 6vw, 58px);
-    font-weight: 400;
-    margin: 25px 0;
+    font-size:clamp(30px,6vw,55px);
+    font-weight:400;
+    margin:25px 0;
 }
 
 .script {
-    font-family: 'Great Vibes', cursive;
-    color: var(--pink);
+    font-family:'Great Vibes',cursive;
+    color:var(--pink);
 }
 
-.purple {
-    color: var(--purple);
-}
+.purple {color:var(--purple)}
 
 p {
-    font-size: clamp(19px, 3vw, 23px);
-    line-height: 1.8;
-    color: #dfd2ed;
-    margin: 18px 0;
+    font-size:clamp(19px,3vw,23px);
+    line-height:1.85;
+    color:#e1d3ef;
+    margin:18px 0;
 }
 
 .divider {
-    width: 110px;
-    height: 1px;
-    margin: 30px auto;
-    background: linear-gradient(
-        90deg, transparent, #d8b4fe, transparent
-    );
-}
-
-.btn {
-    display: inline-block;
-    margin-top: 25px;
-    padding: 15px 30px;
-    border: 1px solid #c084fc;
-    border-radius: 50px;
-    background: linear-gradient(90deg,#7c3aed44,#db277744);
-    color: white;
-    font-family: Montserrat, sans-serif;
-    font-size: 12px;
-    letter-spacing: 2px;
-    text-decoration: none;
-    cursor: pointer;
-    transition: .3s;
-}
-
-.btn:hover {
-    background: #a855f755;
-    transform: translateY(-4px);
-    box-shadow: 0 0 25px #c084fc66;
+    width:110px;
+    height:1px;
+    margin:30px auto;
+    background:linear-gradient(90deg,transparent,#e9c6ff,transparent);
 }
 
 .names {
-    font-size: clamp(35px, 9vw, 75px);
-    letter-spacing: 5px;
-    color: #f5d9ff;
+    font-size:clamp(35px,9vw,75px);
+    letter-spacing:4px;
+    color:#f5d9ff;
 }
 
 .heart {
-    color: #e879f9;
-    text-shadow: 0 0 20px #e879f9;
+    color:#e879f9;
+    text-shadow:0 0 20px #e879f9;
+}
+
+.btn {
+    display:inline-block;
+    margin-top:25px;
+    padding:15px 28px;
+    border:1px solid #d8b4fe;
+    border-radius:50px;
+    background:#9333ea33;
+    color:white;
+    font-family:Montserrat,sans-serif;
+    font-size:11px;
+    letter-spacing:2px;
+    text-decoration:none;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover {
+    background:#9333ea77;
+    transform:translateY(-4px);
+    box-shadow:0 0 25px #c084fc77;
 }
 
 .photo {
-    width: 100%;
-    display: block;
-    margin: 30px auto;
-    border-radius: 18px;
-    border: 1px solid #d8b4fe55;
-    box-shadow: 0 15px 55px #0009;
-    transition: .4s;
+    display:block;
+    width:100%;
+    height:auto;
+    margin:30px auto;
+    border-radius:18px;
+    border:1px solid #c084fc66;
+    box-shadow:0 15px 55px #0009;
+    transition:.4s;
 }
 
 .photo:hover {
-    transform: scale(1.015);
-    box-shadow: 0 0 35px #a855f766;
+    transform:scale(1.015);
+    box-shadow:0 0 35px #a855f766;
 }
 
 .caption {
-    font-family: 'Great Vibes', cursive;
-    font-size: clamp(30px, 6vw, 48px);
-    color: #e9c6ff;
-    margin: 25px 0;
+    font-family:'Great Vibes',cursive;
+    font-size:clamp(30px,6vw,48px);
+    color:#e9c6ff;
 }
 
-.letter {
-    text-align: left;
-}
-
-.letter p {
-    margin: 22px 0;
-}
-
-.song {
-    padding: 22px;
-    margin: 18px 0;
-    border: 1px solid #c084fc55;
-    border-radius: 15px;
-    background: #ffffff08;
-}
-
-.song h3 {
-    font-size: 27px;
-    font-weight: 400;
-    color: #f0d5ff;
-}
-
-.song p {
-    font-family: Montserrat, sans-serif;
-    font-size: 11px;
-    letter-spacing: 2px;
-}
-
-.song a {
-    color: #e9c6ff;
-    text-decoration: none;
-    font-family: Montserrat, sans-serif;
-    font-size: 12px;
-}
+.letter {text-align:left}
+.letter h2,.letter .tag {text-align:center}
 
 footer {
-    text-align: center;
-    padding: 35px 15px;
-    font-family: Montserrat, sans-serif;
-    font-size: 10px;
-    letter-spacing: 3px;
-    color: #bca9d7;
-}
-
-.fade {
-    animation: appear 1.8s ease both;
-}
-
-@keyframes appear {
-    from { opacity: 0; transform: translateY(25px); }
-    to { opacity: 1; transform: translateY(0); }
+    text-align:center;
+    padding:35px 15px;
+    color:#c4a9d9;
+    font:10px Montserrat,sans-serif;
+    letter-spacing:3px;
 }
 
 @media(max-width:600px) {
-    section {
-        padding: 70px 15px;
-    }
-
-    .container {
-        padding: 30px 20px;
-    }
-
-    .names {
-        letter-spacing: 2px;
-    }
+    section {padding:65px 14px}
+    .container {padding:30px 20px}
+    .names {letter-spacing:2px}
 }
 
 @media(prefers-reduced-motion:reduce) {
     *,*::before,*::after {
-        animation: none !important;
-        scroll-behavior: auto !important;
+        animation:none!important;
+        scroll-behavior:auto!important;
     }
 }
 </style>
@@ -285,16 +222,16 @@ footer {
 <div class="glow one"></div>
 <div class="glow two"></div>
 
+<!-- INVISIBLE BACKGROUND AUDIO -->
+<audio id="backgroundMusic" preload="auto"></audio>
+
 <main>
 
 <!-- 01 OPENING -->
-
 <section id="home">
-<div class="container fade">
+<div class="container">
 
-<div class="tag">
-A little universe created with happiness
-</div>
+<div class="tag">A little universe created with happiness</div>
 
 <h1>
 The Last Star<br>
@@ -305,32 +242,33 @@ The Last Star<br>
 
 <p>
 Some surprises are not bought.<br>
-Some are created with a little happiness,<br>
-a little imagination and a lot of meaning.
+Some are created with happiness,<br>
+imagination and a little bit of magic.
 </p>
 
-<p class="script" style="font-size:35px">
-Hey, my dear Angry Bird... 💜
+<p class="script" style="font-size:38px">
+Hey, my Dear Angry Bird... 💜
 </p>
 
-<a class="btn" href="#surprise">
+<button class="btn" id="enterButton">
 ENTER OUR LITTLE UNIVERSE ✦
-</a>
+</button>
+
+<p id="musicStatus" style="display:none;font-size:13px">
+Our little universe has begun. 💜
+</p>
 
 </div>
 </section>
 
 
 <!-- 02 SURPRISE -->
-
 <section id="surprise">
 <div class="container">
 
 <div class="tag">A little secret from Jack</div>
 
-<h2>
-You know what?
-</h2>
+<h2>You know what?</h2>
 
 <p>
 While everyone was waiting for the New Year,
@@ -355,7 +293,6 @@ And that someone was your Crazy Stupid. 💜
 
 
 <!-- 03 JACK AND QUIET -->
-
 <section id="universe">
 <div class="container">
 
@@ -374,94 +311,32 @@ My Dear Forever.<br>
 My Saiyaara Mine.
 </p>
 
-<p>
-And your favourite nickname for me?
-</p>
-
-<h2 class="script">
-Crazy Stupid 💜
-</h2>
+<h2 class="script">Crazy Stupid 💜</h2>
 
 <p>
 Some little names carry more memories
 than a thousand words.
 </p>
 
-<a class="btn" href="#soundtrack">OUR SOUNDTRACK ♫</a>
+<a class="btn" href="#newyear">A NEW CHAPTER ✦</a>
 
 </div>
 </section>
 
 
-<!-- 04 BTS SOUNDTRACK -->
-
-<section id="soundtrack">
-<div class="container">
-
-<div class="tag">The songs behind our little universe</div>
-
-<h2 class="script">Our Little Soundtrack 🎵</h2>
-
-<p>
-Three melodies. Three different feelings.
-One beautiful New Year atmosphere.
-</p>
-
-<div class="divider"></div>
-
-<div class="song">
-<h3>🌙 Still With You</h3>
-<p>JUNGKOOK · MIDNIGHT DREAMS</p>
-<a href="https://www.youtube.com/results?search_query=Jungkook+Still+With+You+official"
-target="_blank" rel="noopener">
-LISTEN ON YOUTUBE ↗
-</a>
-</div>
-
-<div class="song">
-<h3>💜 My You</h3>
-<p>JUNGKOOK · HEARTFELT MOMENTS</p>
-<a href="https://www.youtube.com/results?search_query=Jungkook+My+You+official"
-target="_blank" rel="noopener">
-LISTEN ON YOUTUBE ↗
-</a>
-</div>
-
-<div class="song">
-<h3>✨ Euphoria</h3>
-<p>JUNGKOOK · NEW BEGINNINGS</p>
-<a href="https://www.youtube.com/results?search_query=Jungkook+Euphoria+official"
-target="_blank" rel="noopener">
-LISTEN ON YOUTUBE ↗
-</a>
-</div>
-
-<p class="script">
-A little melody for a little universe. 💜
-</p>
-
-<a class="btn" href="#newyear">NEXT CHAPTER ✦</a>
-
-</div>
-</section>
-
-
-<!-- 05 NEW YEAR WISH -->
-
+<!-- 04 NEW YEAR -->
 <section id="newyear">
 <div class="container">
 
 <div class="tag">A midnight wish from Jack</div>
 
-<h2 class="script">
-Happy New Year
-</h2>
+<h2 class="script">Happy New Year</h2>
 
 <h2>My Dear Forever 💜</h2>
 
 <img
 src="new%20year%20wish.png"
-alt="Jack and Quiet beneath a beautiful purple moon"
+alt="Jack and Quiet beneath a purple moon"
 class="photo">
 
 <p>
@@ -477,9 +352,7 @@ wonderful memories and reasons to be happy.
 
 <div class="divider"></div>
 
-<h2 class="script">
-With love, Jack. 💜
-</h2>
+<h2 class="script">With love, Jack. 💜</h2>
 
 <a class="btn" href="#gift">ONE MORE SURPRISE 🎁</a>
 
@@ -487,16 +360,13 @@ With love, Jack. 💜
 </section>
 
 
-<!-- 06 GIFT -->
-
+<!-- 05 GIFT -->
 <section id="gift">
 <div class="container">
 
 <div class="tag">Something special, just for you</div>
 
-<h2 class="script">
-A Little Gift 🎁
-</h2>
+<h2 class="script">A Little Gift 🎁</h2>
 
 <p>
 I wanted to include something special
@@ -523,16 +393,13 @@ It's about the thought behind it.
 </section>
 
 
-<!-- 07 DREAM FUTURE -->
-
+<!-- 06 FUTURE DREAM -->
 <section id="dream">
 <div class="container">
 
 <div class="tag">A little dream beneath the stars</div>
 
-<h2 class="script">
-Our Dream Universe
-</h2>
+<h2 class="script">Our Dream Universe</h2>
 
 <p>
 Sometimes imagination creates
@@ -548,17 +415,9 @@ class="photo">
 
 <h2 class="script">Our Little Dream Family 💜</h2>
 
-<p>
-🐈 Yoongi — our beautiful white cat.
-</p>
-
-<p>
-👧 Maha — our imagined little daughter.
-</p>
-
-<p>
-👦 Asif — our imagined little son.
-</p>
+<p>🐈 Yoongi — our beautiful white cat.</p>
+<p>👧 Maha — our imagined little daughter.</p>
+<p>👦 Asif — our imagined little son.</p>
 
 <div class="divider"></div>
 
@@ -581,18 +440,13 @@ with happiness and hope.
 </section>
 
 
-<!-- 08 FINAL LETTER -->
-
+<!-- 07 LETTER -->
 <section id="letter">
 <div class="container letter">
 
-<div class="tag" style="text-align:center">
-Before the stars say goodbye to 2026
-</div>
+<div class="tag">Before the stars say goodbye to 2026</div>
 
-<h2 class="script" style="text-align:center">
-To My Saiyaara 💜
-</h2>
+<h2 class="script">To My Saiyaara 💜</h2>
 
 <div class="divider"></div>
 
@@ -613,8 +467,7 @@ something that would bring a smile to you.
 
 <p>
 I imagined the colours, the stars,
-the music, the little pictures
-and all these tiny details.
+the little pictures and all these tiny details.
 </p>
 
 <p>
@@ -646,7 +499,7 @@ And now, here's to a brand-new chapter.
 
 <div class="divider"></div>
 
-<p style="text-align:center;font-size:27px">
+<p style="text-align:center">
 Happy New Year,<br>
 <span class="script" style="font-size:45px">
 My Dear Forever 💜
@@ -658,24 +511,19 @@ Your Crazy Stupid,<br>
 Jack.
 </p>
 
-<a class="btn" href="#final">
-THE LAST STAR ✦
-</a>
+<a class="btn" href="#final">THE LAST STAR ✦</a>
 
 </div>
 </section>
 
 
-<!-- 09 FINAL -->
-
+<!-- 08 FINAL -->
 <section id="final">
 <div class="container">
 
 <div class="tag">2026 → 2027</div>
 
-<h1 class="script">
-A New Beginning
-</h1>
+<h1 class="script">A New Beginning</h1>
 
 <div class="names">
 JACK <span class="heart">✦</span> QUIET
@@ -693,19 +541,13 @@ One beautiful universe.
 Keep Shining, My Saiyaara. 💜
 </h2>
 
-<p>
-Happy New Year 2027!
-</p>
+<p>Happy New Year 2027!</p>
 
 <div class="divider"></div>
 
-<p class="tag">
-Made with care · Jack × Quiet
-</p>
+<p class="tag">Made with care · Jack × Quiet</p>
 
-<a class="btn" href="#home">
-BACK TO OUR STARS ↑
-</a>
+<a class="btn" href="#home">BACK TO OUR STARS ↑</a>
 
 </div>
 </section>
@@ -720,7 +562,7 @@ A LITTLE UNIVERSE CREATED BY JACK 💜
 
 <script>
 
-// BEAUTIFUL RANDOM STAR FIELD
+// STARRY NIGHT SKY
 
 const sky = document.getElementById("stars");
 
@@ -751,9 +593,72 @@ for(let i = 0; i < 150; i++) {
 }
 
 
-// SMOOTH REVEAL ANIMATION
+// BACKGROUND PLAYLIST
+// Use only audio files you own or have permission to play.
+// Keep them in the "music" folder.
 
-const observer = new IntersectionObserver((entries) => {
+const playlist = [
+    "music/track-1.mp3",
+    "music/track-2.mp3",
+    "music/track-3.mp3"
+];
+
+const player = document.getElementById("backgroundMusic");
+
+let currentTrack = 0;
+let musicStarted = false;
+
+async function playPlaylist() {
+
+    if(musicStarted) return;
+
+    musicStarted = true;
+
+    player.volume = 0.35;
+
+    currentTrack = 0;
+
+    player.src = playlist[currentTrack];
+
+    try {
+        await player.play();
+        document.getElementById("musicStatus").style.display = "block";
+    } catch(error) {
+        musicStarted = false;
+        console.log("Audio playback could not start:", error);
+    }
+}
+
+player.addEventListener("ended", function() {
+
+    currentTrack++;
+
+    if(currentTrack >= playlist.length) {
+        currentTrack = 0;
+    }
+
+    player.src = playlist[currentTrack];
+
+    player.play().catch(error => {
+        console.log("Next track could not play:", error);
+    });
+
+});
+
+document.getElementById("enterButton")
+.addEventListener("click", function() {
+
+    playPlaylist();
+
+    document.getElementById("surprise")
+    .scrollIntoView({behavior:"smooth"});
+
+});
+
+
+// SMOOTH CARD REVEALS
+
+const observer = new IntersectionObserver(entries => {
 
     entries.forEach(entry => {
 
@@ -761,12 +666,12 @@ const observer = new IntersectionObserver((entries) => {
 
             entry.target.animate(
                 [
-                    {opacity: 0.65, transform: "translateY(18px)"},
-                    {opacity: 1, transform: "translateY(0)"}
+                    {opacity:0.65, transform:"translateY(18px)"},
+                    {opacity:1, transform:"translateY(0)"}
                 ],
                 {
-                    duration: 900,
-                    easing: "ease-out"
+                    duration:900,
+                    easing:"ease-out"
                 }
             );
 
@@ -774,7 +679,7 @@ const observer = new IntersectionObserver((entries) => {
 
     });
 
-}, {threshold: 0.15});
+},{threshold:0.15});
 
 document.querySelectorAll(".container").forEach(card => {
     observer.observe(card);
